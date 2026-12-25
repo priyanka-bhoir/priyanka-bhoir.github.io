@@ -5,9 +5,21 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Priyanka Bhoir</title>
-  <meta content="" name="description">
+  <title>Priyanka Bhoir | Software Engineer</title>
+  <meta content="Priyanka Bhoir is a software engineer specializing in Python, JavaScript, Flutter, and information security." name="description">
   <meta content="" name="keywords">
+  <meta name="theme-color" content="#173b6c">
+
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem("theme");
+      var systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+    })();
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -30,6 +42,10 @@
 
 <body>
 
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" title="Switch theme">
+    <i class="bx bx-moon" aria-hidden="true"></i>
+  </button>
+
   <!-- ======= Mobile nav toggle button ======= -->
   <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
 
@@ -41,11 +57,9 @@
         <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
         <h1 class="text-light"><a href="index.html">Priyanka Bhoir</a></h1>
         <div class="social-links mt-3 text-center">
-          <a href="https://twitter.com/_piyulove" class="twitter"><i class="bx bxl-twitter"></i></a>
           <a href="https://github.com/priyanka-bhoir" class="github"><i class="bx bxl-github"></i></a>
-          <a href="http://instagram.com/_piyulove" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="https://join.skype.com/invite/WKp8qAXR0pXk" class="skype"><i class="bx bxl-skype"></i></a>
           <a href="https://www.linkedin.com/in/priyankabhoir1/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://leetcode.com/priyanka-bhoir" class="leetcode" aria-label="LeetCode profile"><i class="bx bx-code-alt"></i></a>
         </div>
       </div>
 
@@ -53,7 +67,9 @@
         <ul>
           <li class="active"><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
           <li><a href="#about"><i class="bx bx-user"></i> <span>About</span></a></li>
+          <li><a href="#skills"><i class="bx bx-code-alt"></i> <span>Skills</span></a></li>
           <li><a href="#resume"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
+          <li><a href="#projects"><i class="bx bx-folder"></i> <span>Projects</span></a></li>
           <li><a href="#contact"><i class="bx bx-phone"></i><span>Contact</span></a></li>         
                  
 
@@ -67,8 +83,13 @@
   <!-- ======= Hero Section ======= -->
   <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
     <div class="hero-container" data-aos="fade-in">
-      <h2>Priyanka Bhoir</h2>
-      <p>who am i..! <span class="typed" data-typed-items="IT Engineer "></span></p>
+      <h1>Priyanka Bhoir</h1>
+      <p class="lead">Software Engineer — <span class="typed" data-typed-items="Java Developer, Android Developer, Backend Engineer"></span></p>
+      <div class="hero-cta">
+        <a href="#resume" class="btn-get-started" data-aos="zoom-in">View Resume</a>
+        <a href="assets/Priyanka_Bhoir_Resume.pdf" class="btn-contact" download data-aos="zoom-in" data-aos-delay="50">Download Resume</a>
+        <a href="#contact" class="btn-contact" data-aos="zoom-in" data-aos-delay="100">Contact Me</a>
+      </div>
     </div>
   </section><!-- End Hero -->
 
@@ -88,23 +109,24 @@
             <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>IT Engineer</h3>
-            
+            <h3>Software Engineer</h3>
+            <p>
+              Software engineer experienced in designing and scaling reliable systems, improving application
+              stability, and solving complex engineering problems. Interested in building high-performance
+              distributed systems at scale.
+            </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="icofont-rounded-right"></i> <strong>Udemy:</strong> Flutter Api & json courese</li>
-                
-                  <li><i class="icofont-rounded-right"></i> <strong>NPTEL Certification:</strong> Ethical Hacking</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>IBM:</strong> Big Data 101</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Location:</strong> Mumbai, India</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Degree:</strong> Bachelor of Engineering, IT</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Current Role:</strong> Software Engineer at TCS</li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="icofont-rounded-right"></i> <strong>Age:</strong> 21</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>Degree:</strong> Bachleor of Engineering</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> Er.priyankabhoir1@gmail.com</li>
-                  
+                  <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> bhoirpriyanka570@gmail.com</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>GitHub:</strong> priyanka-bhoir</li>
                 </ul>
               </div>
             </div>
@@ -131,23 +153,23 @@
           <div class="col-lg-6" data-aos="fade-up">
 
             <div class="progress">
-              <span class="skill">Android <i class="val">86%</i></span>
+              <span class="skill">Java <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">Python <i class="val">97%</i></span>
+              <span class="skill">Kotlin &amp; Android SDK <i class="val">85%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">JavaScript <i class="val">93%</i></span>
+              <span class="skill">SQL &amp; Python <i class="val">88%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
@@ -156,16 +178,16 @@
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
 
             <div class="progress">
-              <span class="skill"> Pentesting <i class="val">80%</i></span>
+              <span class="skill">REST APIs &amp; JSON <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">Flutter <i class="val">60%</i></span>
+              <span class="skill">System Design &amp; OOP <i class="val">82%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
@@ -176,8 +198,7 @@
         </div>
 
       </div>
-    </section>
-    ><!-- End Skills Section -->
+    </section><!-- End Skills Section -->
 
     <!-- ======= Resume Section ======= -->
     <section id="resume" class="resume">
@@ -190,62 +211,59 @@
 
         <div class="row">
           <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Summary</h3>
-            <div class="resume-item pb-0">
-              <h4>Priyanka Bhoir</h4>
-              
+            <h3 class="resume-title">Professional Experience</h3>
+            <div class="resume-item">
+              <h4>Software Engineer</h4>
+              <h5>Sep 2022 - Present</h5>
+              <p><em>Tata Consultancy Services, Mumbai, India</em></p>
               <ul>
-                <li>sarigam</li>
-                <li>+91 7984423265</li>
-                <li>er.priyankabhoir1@gmail.com</li>
+                <li>Built and scaled Java backend services for Zions National Bank across core banking workflows.</li>
+                <li>Designed a Cash Reconciliation System and improved system stability through defect resolution.</li>
+                <li>Reduced UserLock incidents by 95% and integrated an AI prediction model with 99% accuracy.</li>
+                <li>Mitigated OWASP Top 10 vulnerabilities and integrated Quartz with the BANCS platform.</li>
               </ul>
             </div>
-
-            <h3 class="resume-title">Education</h3>
             <div class="resume-item">
-              <h4>Bachleor's in Inforamtion Technology(Pursuing)</h4>
-              <h5>2016 - 2020</h5>
-              <p><em>Laxmi Institute of Technology ,Sarigam</em></p>
-              <h4>12th GSEB </h4>
-              <h5>2014 - 2016</h5>
-              <p><em>Laxmi International School</em></p>
-               <h4>10th GSEB </h4>
-              <h5>2014</h5>
-              <p><em>Shree sarigam School</em></p>
-             
+              <h4>Software Developer (Android)</h4>
+              <h5>Dec 2020 - Aug 2022</h5>
+              <p><em>Enjay IT Solutions, Bhilad, Gujarat</em></p>
+              <ul>
+                <li>Developed Sampark Setu onboarding flows and dynamic-link referral features.</li>
+                <li>Built Sangam Mobile CRM attendance tracking, reporting dashboards, and custom alerts.</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <h4>Android Intern</h4>
+              <h5>Oct 2020 - Nov 2020</h5>
+              <p><em>Pysber Technologies, Mumbai</em></p>
+              <ul>
+                <li>Developed and launched StudeeBee and Skillionairez Android applications.</li>
+              </ul>
             </div>
            
           </div>
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
             <h3 class="resume-title">Technical Skills</h3>
             <div class="resume-item">
-              <h4>Operating Systems:</h4>
+              <h4>Languages &amp; Core CS</h4>
               <ul>
-                <li>Windows</li>
-                <li>Linux</li>
-                <li>Kali Linux</li>
-                <li>Parrot Os</li>
+                <li>Java, Kotlin, SQL, Python, JavaScript</li>
+                <li>Data Structures, Algorithms, System Design, OOP</li>
               </ul>
             </div>
             <div class="resume-item">
-              <h4>Languages</h4>
+              <h4>Backend &amp; Mobile</h4>
               <ul>
-                <li>C</li>
-                <li>C++</li>
-                <li>Python</li>
-                <li>assembly</li>
-                <li>Java</li>
-                <li>Javascript</li>
-                <li>HTML</li>
-                <li>Css</li>
-                <li>dart</li>
+                <li>REST APIs, JSON, MVVM, MVC, Design Patterns</li>
+                <li>Android SDK, XML, SQLite, Room</li>
               </ul>
             </div>
             <div class="resume-item">
-              <h4>Database</h4>
+              <h4>Tools &amp; Education</h4>
               <ul>
-                <li>Sql</li>
-                <li>mongo</li>
+                <li>Git, Linux, Postman, Gradle, Android Studio</li>
+                <li>Gujarat University, B.E. Information Technology, 2016-2020</li>
+                <li>CGPA: 8.60/10</li>
               </ul>
             </div>
           </div>
@@ -256,42 +274,87 @@
       
     </section><!-- End Resume Section -->
 
+    <!-- ======= Projects Section ======= -->
+    <section id="projects" class="projects section-bg">
+      <div class="container">
+        <div class="section-title">
+          <h2>Projects</h2>
+        </div>
+        <div class="row">
+          <div class="col-lg-6 mb-4" data-aos="fade-up">
+            <div class="project-card">
+              <h3>Custom Library for Alerts and Progress</h3>
+              <p>Reusable Android components for alerts and progress indicators.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
+              <h3>Sudoku App</h3>
+              <p>An Android puzzle application with an interactive Sudoku experience.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4" data-aos="fade-up">
+            <div class="project-card">
+              <h3>WhatsApp Shortcut Messaging</h3>
+              <p>A shortcut-based Android utility for sending WhatsApp messages quickly.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
+              <h3>360 Degree Hair Salon App</h3>
+              <p>A demonstration APK for a Mumbai-based hair salon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Projects Section -->
+
     <!--Contact me section-->
 
 
    <!-- End Portfolio Section -->
 
-<center>
-     <section  id="contact" class="resume">
-  </center>
-    <div class="container">
-      <div class="section-title">
-        <h2>Contact</h2>
-    
-      </div>
-      <div class="row">
-      <div class="col-lg-6" data-aos="fade-up"> 
-               <div class="contact ">
-                    <h1 class="title ">Contact Me</h1>
-                    <form accept-charset="UTF-8" action="https://formspree.io/f/mknpbqzg" method="POST">
-                        <p>Name</p>
-                        <input id="name" type="text" name="Name: " placeholder="Enter name..." required>
-                        <p>Email</p>
-                        <input id="_replyto" type="email" name="Email: " placeholder="Enter email..." required>
-                        <!-- <p>Phone</p>
-                        <input id="phone" type="text" name="phone: " placeholder="Enter phone..."> -->
-                        <p>Message</p>
-                        <textarea id="message" name="message: " placeholder="Type your message here..." required></textarea>
-                        <br/>
-                        <br/>
-                        <button id="submit" color="blue" class="btn submit" type="submit" value="Send message" onclick=""> Send Message</button>
-                        <br/>
-                   </form>
-                </div>
-           </div>     
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact</h2>
         </div>
-    </div>
-</section>
+
+        <div class="row">
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="contact-card">
+              <h3>Get in touch</h3>
+              <p>I'm open to opportunities and collaborations. Send a message and I'll reply soon.</p>
+              <form accept-charset="UTF-8" action="https://formspree.io/f/mknpbqzg" method="POST">
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" placeholder="Enter name" required>
+
+                <label for="_replyto">Email</label>
+                <input id="_replyto" type="email" name="email" placeholder="Enter email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+
+                <button id="submit" class="btn submit" type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info">
+              <h3>Contact Info</h3>
+              <p><strong>Location:</strong> Mumbai, India</p>
+              <p><strong>Email:</strong> bhoirpriyanka570@gmail.com</p>
+              <div class="social-small mt-3">
+                <a href="https://github.com/priyanka-bhoir" class="github"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/priyankabhoir1/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://leetcode.com/priyanka-bhoir" class="leetcode" aria-label="LeetCode profile"><i class="bx bx-code-alt"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     
 

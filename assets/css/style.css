@@ -1,7 +1,33 @@
 
+  :root {
+    --page-bg: #ffffff;
+    --text-color: #272829;
+    --heading-color: #173b6c;
+    --section-bg: #f5f8fd;
+    --card-bg: #ffffff;
+    --card-border: #e4e9f2;
+    --muted-text: #556;
+    --soft-bg: #dce8f8;
+    --resume-badge-bg: #e4edf9;
+  }
+
+  html[data-theme="dark"] {
+    --page-bg: #0b1220;
+    --text-color: #d9e2ef;
+    --heading-color: #73baf2;
+    --section-bg: #111827;
+    --card-bg: #151e2e;
+    --card-border: #2a3850;
+    --muted-text: #bdc7d5;
+    --soft-bg: #26344a;
+    --resume-badge-bg: #26344a;
+  }
+
 body {
     font-family: "Open Sans", sans-serif;
-    color: #272829;
+    color: var(--text-color);
+    background: var(--page-bg);
+    transition: background-color 0.25s ease, color 0.25s ease;
   }
   
   a {
@@ -15,6 +41,31 @@ body {
   
   h1, h2, h3, h4, h5, h6 {
     font-family: "Raleway", sans-serif;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 9999;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    background: #173b6c;
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+  }
+
+  .theme-toggle i {
+    font-size: 21px;
+  }
+
+  .theme-toggle:focus-visible,
+  .theme-toggle:hover {
+    outline: 3px solid rgba(20, 157, 221, 0.35);
+    background: #149ddd;
   }
   
   /*--------------------------------------------------------------
@@ -118,6 +169,9 @@ body {
     #main {
       margin-left: 0;
     }
+    .mobile-nav-toggle {
+      right: 70px;
+    }
   }
   
   /*--------------------------------------------------------------
@@ -202,7 +256,7 @@ body {
   #hero {
     width: 100%;
     height: 100vh;
-    background: url("../img/hero-bg.jpg") top center;
+    background: linear-gradient(135deg, rgba(23,59,108,0.9) 0%, rgba(20,157,221,0.85) 100%), url("../img/hero-bg.jpg") top center;
     background-size: cover;
   }
   
@@ -223,20 +277,46 @@ body {
     min-width: 300px;
   }
   
-  #hero h2 {
+
+  #hero h1 {
     margin: 0 0 10px 0;
-    font-size: 64px;
+    font-size: 48px;
     font-weight: 700;
-    line-height: 56px;
     color: #fff;
+    text-shadow: 0 4px 18px rgba(0,0,0,0.35);
+    letter-spacing: 0.5px;
   }
-  
-  #hero p {
-    color: #fff;
-    margin-bottom: 50px;
-    font-size: 26px;
+
+  #hero .lead {
+    color: #eef6ff;
+    margin-bottom: 26px;
+    font-size: 20px;
     font-family: "Poppins", sans-serif;
   }
+
+  .hero-cta a {
+    display: inline-block;
+    margin: 6px 8px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .hero-cta .btn-get-started {
+    background: #fff;
+    color: #173b6c;
+    box-shadow: 0 6px 20px rgba(23,59,108,0.18);
+  }
+
+  .btn-contact {
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.15);
+  }
+
+  .hero-cta a:hover { transform: translateY(-3px); }
   
   #hero p span {
     color: #fff;
@@ -270,9 +350,69 @@ body {
     padding: 60px 0;
     overflow: hidden;
   }
+
+  /* General card styles */
+  .contact-card, .contact-info {
+    background: var(--card-bg);
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 8px 30px rgba(23,59,108,0.08);
+  }
+
+  .contact-card h3, .contact-info h3 { color: var(--heading-color); margin-bottom: 10px; }
+
+  .contact-card p { color: var(--muted-text); margin-bottom: 14px; }
+
+  .contact-card label { display:block; margin:10px 0 6px; color:var(--text-color); font-weight:600; }
+
+  .contact-card input[type="text"], .contact-card input[type="email"], .contact-card textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--card-border);
+    background: var(--page-bg);
+    color: var(--text-color);
+    resize: vertical;
+  }
+
+  .contact-card textarea { min-height: 120px; }
+
+  .btn.submit {
+    margin-top: 12px;
+    background: #149ddd;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .contact-info p { margin-bottom: 8px; }
+
+  .project-card {
+    height: 100%;
+    padding: 24px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(23,59,108,0.08);
+  }
+
+  .project-card h3 {
+    color: var(--heading-color);
+    font-size: 20px;
+  }
+
+  .project-card p {
+    color: var(--muted-text);
+    margin-bottom: 0;
+  }
+
+  .social-small a { display:inline-block; margin-right:8px; width:40px; height:40px; line-height:40px; text-align:center; border-radius:8px; background:var(--soft-bg); color:var(--heading-color); }
   
   .section-bg {
-    background: #f5f8fd;
+    background: var(--section-bg);
   }
   
   .section-title {
@@ -285,7 +425,7 @@ body {
     margin-bottom: 20px;
     padding-bottom: 20px;
     position: relative;
-    color: #173b6c;
+    color: var(--heading-color);
   }
   
   .section-title h2::after {
@@ -309,7 +449,7 @@ body {
   .about .content h3 {
     font-weight: 700;
     font-size: 26px;
-    color: #173b6c;
+    color: var(--heading-color);
   }
   
   .about .content ul {
@@ -348,7 +488,7 @@ body {
     display: block;
     font-weight: 600;
     font-family: "Poppins", sans-serif;
-    color: #050d18;
+    color: var(--text-color);
   }
   
   .skills .progress .skill .val {
@@ -357,7 +497,7 @@ body {
   }
   
   .skills .progress-bar-wrap {
-    background: #dce8f8;
+    background: var(--soft-bg);
   }
   
   .skills .progress-bar {
@@ -375,7 +515,7 @@ body {
     font-weight: 700;
     margin-top: 15px;
     margin-bottom: 20px;
-    color: #050d18;
+    color: var(--text-color);
   }
   
   .resume .resume-item {
@@ -391,13 +531,13 @@ body {
     font-weight: 600;
     text-transform: uppercase;
     font-family: "Poppins", sans-serif;
-    color: #050d18;
+    color: var(--text-color);
     margin-bottom: 10px;
   }
   
   .resume .resume-item h5 {
     font-size: 16px;
-    background: #e4edf9;
+    background: var(--resume-badge-bg);
     padding: 5px 15px;
     display: inline-block;
     font-weight: 600;
@@ -413,7 +553,7 @@ body {
   }
   
   .resume .resume-item:last-child {
-    padding-bottom:10;
+    padding-bottom: 10px;
   
   }
   

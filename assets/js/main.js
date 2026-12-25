@@ -7,6 +7,33 @@
 !(function($) {
   "use strict";
 
+  // Theme
+  var themeToggle = document.getElementById("theme-toggle");
+  var themeIcon = themeToggle ? themeToggle.querySelector("i") : null;
+
+  function updateThemeButton(theme) {
+    if (!themeToggle || !themeIcon) return;
+    var isDark = theme === "dark";
+    themeIcon.className = isDark ? "bx bx-sun" : "bx bx-moon";
+    themeToggle.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
+    var themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) {
+      themeColor.setAttribute("content", isDark ? "#0b1220" : "#173b6c");
+    }
+  }
+
+  updateThemeButton(document.documentElement.getAttribute("data-theme"));
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var currentTheme = document.documentElement.getAttribute("data-theme");
+      var newTheme = currentTheme === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", newTheme);
+      localStorage.setItem("theme", newTheme);
+      updateThemeButton(newTheme);
+    });
+  }
+
   // Hero typed
   if ($('.typed').length) {
     var typed_strings = $(".typed").data('typed-items');
